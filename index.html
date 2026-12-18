@@ -17,6 +17,7 @@ a{color:#2A6F6D}a:hover{color:#15343B}
 .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
 @keyframes wapulse{0%{transform:scale(.85);opacity:1}100%{transform:scale(1.35);opacity:0}}
 .wa-pulse{animation:wapulse 2s ease-out infinite}
+.jimg{-webkit-mask-image:linear-gradient(to bottom,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 78%,transparent 100%)}
 @media (prefers-reduced-motion: reduce){.rise,.wa-pulse{animation:none}}
 </style>
 <style>
@@ -35,7 +36,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #8FD0CD;outline-offset:3p
  .nav > a:last-child{display:none!important}
  #waBubble{display:none!important}
  .herocards{display:none!important}
- .heroimg{min-height:500px!important;flex-basis:100%!important}
+ .heroimg{min-height:480px!important;flex-basis:100%!important;order:-1}
+ #topo > .rise{padding-top:8px!important}
  .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
  .stats > div:last-child{grid-column:1 / -1;min-height:0!important;flex-direction:row!important;align-items:center;gap:12px}
  .stats > div:last-child > span:last-child{font-size:24px!important}
